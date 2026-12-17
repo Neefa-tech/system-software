@@ -1,0 +1,5 @@
+Here are some links:
+Visit https://example.com for examples.
+Also try http://sub.domain.co.uk/path?query=1#frag
+Plain text, and www.test-site.org/page
+Not a link: ftp:/bad.example
